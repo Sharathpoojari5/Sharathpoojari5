@@ -18,14 +18,11 @@
 👉 [Open the quest](https://github.com/Sharathpoojari5/LIVE-CRIECKET-COMMENTRY-USING-AI)
 
 ### 📋 Quest 2: taskpro
-**Language:** Python
-**Goal:** Python project. *(Tell me what it does and I'll add it.)*
+**Language:** Python (FastAPI backend), React frontend
+**Goal:** An AI-powered personal "life OS" that uses AI to refine your tasks and keep you focused.
 👉 [Open the quest](https://github.com/Sharathpoojari5/taskpro)
 
 ### 🌱 Quest 3: smart-irrigation
-**Language:** HTML
-**Goal:** Smart irrigation project. *(Tell me what it does and I'll add it.)*
+**Language:** HTML (Flask backend in Python)
+**Goal:** A smart irrigation system dashboard with an ESP8266 + STM32 backend, deployed on Render.
 👉 [Open the quest](https://github.com/Sharathpoojari5/smart-irrigation)
-
----
-*Quest details marked "Tell me" are placeholders until you give the facts.*
