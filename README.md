@@ -2,6 +2,7 @@
 
 > **Class:** AI Developer
 > **Main languages:** Python · HTML
+> 🕹️ **[Play my project game](https://sharathpoojari5.github.io)**
 
 ## 🧭 Character Sheet
 | Stat | Value |
@@ -15,6 +16,7 @@
 ### 🏏 Quest 1: Live Cricket Commentary using AI
 **Language:** Python
 **Goal:** Build live cricket commentary with AI.
+🕹️ **Small game:** [Play the cricket mini game](https://sharathpoojari5.github.io) to understand this quest.
 👉 [Open the quest](https://github.com/Sharathpoojari5/LIVE-CRIECKET-COMMENTRY-USING-AI)
 
 ### 📋 Quest 2: taskpro
